@@ -1,0 +1,6 @@
+{
+  "name": "Falcon Video Saver",
+  "description": "Personal media organizer to save, organize, and access social media links, videos, images, and audio files via Android Share.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

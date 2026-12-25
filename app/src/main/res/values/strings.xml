@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Falcon Video Saver</string>
+    <string name="app_brand_caps">FALCON VIDEO SAVER</string>
+    <string name="file_provider_desc">Shared Media Files</string>
+</resources>
